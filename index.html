@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Verma — Graphic Design Portfolio</title>
+  <meta
+    name="description"
+    content="Graphic design portfolio showcasing Adobe Photoshop, Illustrator, Package Design, Premiere Pro, and Canva brand systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-monogram">AV</span>
+        <span class="brand-text">
+          <strong id="nav-name">Aarav Verma</strong>
+          <small id="nav-tag">Visual &amp; Brand Designer</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#disciplines">Capabilities</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="print-pdf-btn" class="btn btn-outline" title="Print or Save as A4 PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Export PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Print-only Cover Masthead (Appears automatically when exporting to PDF) -->
+  <section class="print-only print-masthead">
+    <div class="container">
+      <div class="print-kicker">GRAPHIC DESIGN PORTFOLIO &middot; 2026</div>
+      <h1 id="print-name">Aarav Verma</h1>
+      <p id="print-subtitle">Photoshop &middot; Illustrator &middot; Package Design &middot; Premiere Pro &middot; Canva</p>
+      <p id="print-contact" class="print-contact-line"></p>
+    </div>
+  </section>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            <span id="hero-availability">Open for freelance &amp; studio roles</span>
+          </span>
+          <span class="mono-meta" id="hero-location">Mumbai / Remote</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-headline">
+          Visual storytelling across <em>print, packaging, motion,</em> and brand systems.
+        </h1>
+
+        <p class="hero-subtitle" id="hero-subheadline">
+          Multidisciplinary graphic designer crafting tactile packaging, crisp vector identities,
+          surreal composites, cinematic edits, and scalable Canva brand kits.
+        </p>
+
+        <div class="hero-cta no-print">
+          <a href="#work" class="btn btn-primary">Explore Selected Work</a>
+          <button type="button" id="hero-pdf-btn" class="btn btn-ghost">Save Print-Ready PDF &rarr;</button>
+        </div>
+
+        <!-- Discipline Quick-Jump Strip -->
+        <div class="discipline-strip no-print" id="discipline-strip" aria-label="Filter by tool or discipline">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Grid -->
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">01 / Selected Case Studies</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar no-print" id="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Toolstack Matrix -->
+    <section id="disciplines" class="capabilities-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">02 / Craft &amp; Toolstack</span>
+            <h2 class="section-title">Five Disciplines, One Cohesive Standard</h2>
+          </div>
+          <p class="section-desc">
+            From print-ready CMYK dielines to 4K motion timelines and client-editable brand templates.
+          </p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="section-eyebrow">03 / Let's Collaborate</span>
+            <h2>Have a brand, package, or campaign in mind?</h2>
+            <p>
+              Available for product packaging, brand identity systems, photo retouching,
+              commercial video editing, and turnkey Canva template kits.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-row">
+              <a href="mailto:hello@yourstudio.design" id="contact-email-link" class="email-display">
+                hello@yourstudio.design
+              </a>
+              <button type="button" id="copy-email-btn" class="btn btn-outline no-print">Copy Email</button>
+            </div>
+            <div class="social-links no-print" id="social-links">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span>&copy; 2026 <span id="footer-name">Aarav Verma</span>. Portfolio Template.</span>
+      <span class="mono-meta">Edit <code>projects-data.js</code> to add your own work.</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop no-print" id="case-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close case study">&times;</button>
+      <div id="modal-body">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="projects-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
